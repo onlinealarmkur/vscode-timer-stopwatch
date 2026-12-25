@@ -111,15 +111,15 @@
     "check": "npm run lint && npm run test && npm run build:production"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/vscode": "1.138.0",
-    "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "^4.0.0",
+    "@vscode/test-electron": "^4.0.0",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
-    "oxlint": "^1.90.0",
+    "oxlint": "^1.99.0",
     "oxlint-tsgolint": "^7.0.2005",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "@azure/identity": {
